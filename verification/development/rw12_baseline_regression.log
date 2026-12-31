@@ -1,0 +1,17 @@
+test_cancelled_zero_total (tests.test_compound.CompoundRegression.test_cancelled_zero_total) ... FAIL
+
+======================================================================
+FAIL: test_cancelled_zero_total (tests.test_compound.CompoundRegression.test_cancelled_zero_total)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/a37a7562bf79/rowwitness12/tests/test_compound.py", line 12, in test_cancelled_zero_total
+    self.assertEqual(report["status"], "review")
+AssertionError: 'no_loss_observed' != 'review'
+- no_loss_observed
++ review
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.029s
+
+FAILED (failures=1)

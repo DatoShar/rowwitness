@@ -1,0 +1,32 @@
+INCONCLUSIVE (exit 2): condition or witness verification incomplete. Any concrete findings below still apply.
+SQLite 3.55.0   |   1 tables   |   0 foreign keys
+Fixture       direct           wrapped
+empty         preserved        preserved
+paired        preserved        preserved
+crossed       preserved        preserved
+shared        preserved        preserved
+optional      preserved        preserved
+Compound probes: 11 attempts.
+Edge probes: 20 runs, 0 findings/rejections.
+direct/compound-1  FK violations 0  integrity ok  FK enforcement on
+  "orders"   2 -> 1 rows   1 missing keys
+wrapped/compound-1  FK violations 0  integrity ok  FK enforcement on
+  "orders"   2 -> 1 rows   1 missing keys
+direct witness for "orders"   2 -> 1 inserts
+  migration line 1 (DELETE)   matching copies 0
+wrapped witness for "orders"   2 -> 1 inserts
+  migration line 1 (DELETE)   matching copies 0
+Coverage — sampled observations only
+  direct line 1 WHERE status = 'cancelled' AND total = 0: true=2, false=66, null=0
+  wrapped line 1 WHERE status = 'cancelled' AND total = 0: true=2, false=66, null=0
+  direct line 1 WHERE narrow AND operand (status = 'cancelled') with siblings TRUE: true=2, false=5, null=0
+  wrapped line 1 WHERE narrow AND operand (status = 'cancelled') with siblings TRUE: true=2, false=5, null=0
+  direct line 1 WHERE narrow AND operand (total = 0) with siblings TRUE: true=2, false=2, null=0
+  wrapped line 1 WHERE narrow AND operand (total = 0) with siblings TRUE: true=2, false=2, null=0
+  direct line 1 WHERE id IS NULL: true=0, false=66, null=0
+  wrapped line 1 WHERE id IS NULL: true=0, false=66, null=0
+  NOT EXERCISED: direct line 1 WHERE id IS NULL — true
+  NOT EXERCISED: wrapped line 1 WHERE id IS NULL — true
+Finite sampled rows; conditions are pre-statement evaluations, including narrow Boolean operands, not execution-path coverage. SQL semantics outside analyzed scopes, trigger logic, other combinations, constraints and larger datasets remain unproven. Application invariants, production runners, file-backed WAL and concurrency are not tested.
+INCONCLUSIVE   Coverage incomplete. Do not interpret this result as preservation.
+Report directory   incomplete

@@ -1,0 +1,2931 @@
+{
+  "format": 3,
+  "tool": "1.2.0",
+  "sqlite": "3.55.0",
+  "status": "inconclusive",
+  "tables": 1,
+  "declared_foreign_keys": 0,
+  "generated_shapes": [
+    "paired",
+    "crossed",
+    "shared",
+    "optional"
+  ],
+  "runs": [
+    {
+      "mode": "direct",
+      "shape": "empty",
+      "inserts": 0,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "empty",
+      "inserts": 0,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "paired",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "paired",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "crossed",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "crossed",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "shared",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "shared",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "optional",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "optional",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-1",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "orders"
+          ],
+          "before": 2,
+          "after": 1,
+          "kind": "rows",
+          "lost": 1,
+          "missing_keys": 1
+        }
+      ],
+      "conditions": {
+        "0:0": {
+          "true": 1,
+          "false": 1,
+          "null": 0
+        },
+        "0:1": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-1",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "orders"
+          ],
+          "before": 2,
+          "after": 1,
+          "kind": "rows",
+          "lost": 1,
+          "missing_keys": 1
+        }
+      ],
+      "conditions": {
+        "0:0": {
+          "true": 1,
+          "false": 1,
+          "null": 0
+        },
+        "0:1": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-2",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "orders"
+          ],
+          "before": 3,
+          "after": 2,
+          "kind": "rows",
+          "lost": 1,
+          "missing_keys": 1
+        }
+      ],
+      "conditions": {
+        "0:0": {
+          "true": 1,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-2",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "orders"
+          ],
+          "before": 3,
+          "after": 2,
+          "kind": "rows",
+          "lost": 1,
+          "missing_keys": 1
+        }
+      ],
+      "conditions": {
+        "0:0": {
+          "true": 1,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 1,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-3",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "8401"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-3",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "8401"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-4",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "8401"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-4",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "8401"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-5",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-5",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-6",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-6",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-7",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-7",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-8",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-8",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'rw_8401'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-9",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-9",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-10",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-10",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled!'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "compound-11",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "8401"
+        }
+      ]
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-11",
+      "inserts": 2,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 2,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved",
+      "compound_focus": [
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "status",
+          "value": "'cancelled'"
+        },
+        {
+          "table": "orders",
+          "row": 0,
+          "column": "total",
+          "value": "8401"
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-1",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-1",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-2",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-2",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-3",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-3",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-4",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-4",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-5",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-5",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-6",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-6",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-7",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "9223372036854775807",
+        "1"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-7",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "9223372036854775807",
+        "1"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-8",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'cancelled'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-8",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 1,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'cancelled'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-9",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "9223372036854775807",
+        "1"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-9",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "9223372036854775807",
+        "1"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-10",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "'L'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-10",
+      "inserts": 3,
+      "pragmas": [],
+      "findings": [],
+      "conditions": {
+        "0:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        },
+        "0:1": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "0:2": {
+          "true": 0,
+          "false": 0,
+          "null": 0
+        },
+        "1:0": {
+          "true": 0,
+          "false": 3,
+          "null": 0
+        }
+      },
+      "probe_values_observed": [
+        "'L'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "orders": {
+          "id": "id",
+          "status": "status",
+          "total": "total"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    }
+  ],
+  "coverage": {
+    "probes": [
+      {
+        "shape": "edge-1",
+        "table": "orders",
+        "column": "id",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-2",
+        "table": "orders",
+        "column": "status",
+        "requested": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ],
+        "observed": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ]
+      },
+      {
+        "shape": "edge-3",
+        "table": "orders",
+        "column": "total",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-4",
+        "table": "orders",
+        "column": "id",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-5",
+        "table": "orders",
+        "column": "status",
+        "requested": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ],
+        "observed": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ]
+      },
+      {
+        "shape": "edge-6",
+        "table": "orders",
+        "column": "total",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-7",
+        "table": "orders",
+        "column": "id",
+        "requested": [
+          "9223372036854775807",
+          "1"
+        ],
+        "observed": [
+          "9223372036854775807",
+          "1"
+        ]
+      },
+      {
+        "shape": "edge-8",
+        "table": "orders",
+        "column": "status",
+        "requested": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'cancelled'"
+        ],
+        "observed": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'cancelled'"
+        ]
+      },
+      {
+        "shape": "edge-9",
+        "table": "orders",
+        "column": "total",
+        "requested": [
+          "9223372036854775807",
+          "1"
+        ],
+        "observed": [
+          "9223372036854775807",
+          "1"
+        ]
+      },
+      {
+        "shape": "edge-10",
+        "table": "orders",
+        "column": "status",
+        "requested": [
+          "'L'"
+        ],
+        "observed": [
+          "'L'"
+        ]
+      }
+    ],
+    "skipped_probes": [],
+    "compound_attempts": 11,
+    "compound_seed_failures": [],
+    "trigger_populated_tables": {},
+    "omitted_sql_hints": {
+      "strings": [],
+      "numbers": []
+    },
+    "conditions": [
+      {
+        "line": 1,
+        "condition": "WHERE status = 'cancelled' AND total = 0",
+        "mode": "direct",
+        "observed": {
+          "true": 2,
+          "false": 66,
+          "null": 0
+        }
+      },
+      {
+        "line": 1,
+        "condition": "WHERE status = 'cancelled' AND total = 0",
+        "mode": "wrapped",
+        "observed": {
+          "true": 2,
+          "false": 66,
+          "null": 0
+        }
+      },
+      {
+        "line": 1,
+        "condition": "WHERE narrow AND operand (status = 'cancelled') with siblings TRUE",
+        "mode": "direct",
+        "observed": {
+          "true": 2,
+          "false": 5,
+          "null": 0
+        }
+      },
+      {
+        "line": 1,
+        "condition": "WHERE narrow AND operand (status = 'cancelled') with siblings TRUE",
+        "mode": "wrapped",
+        "observed": {
+          "true": 2,
+          "false": 5,
+          "null": 0
+        }
+      },
+      {
+        "line": 1,
+        "condition": "WHERE narrow AND operand (total = 0) with siblings TRUE",
+        "mode": "direct",
+        "observed": {
+          "true": 2,
+          "false": 2,
+          "null": 0
+        }
+      },
+      {
+        "line": 1,
+        "condition": "WHERE narrow AND operand (total = 0) with siblings TRUE",
+        "mode": "wrapped",
+        "observed": {
+          "true": 2,
+          "false": 2,
+          "null": 0
+        }
+      },
+      {
+        "line": 1,
+        "condition": "WHERE id IS NULL",
+        "mode": "direct",
+        "observed": {
+          "true": 0,
+          "false": 66,
+          "null": 0
+        }
+      },
+      {
+        "line": 1,
+        "condition": "WHERE id IS NULL",
+        "mode": "wrapped",
+        "observed": {
+          "true": 0,
+          "false": 66,
+          "null": 0
+        }
+      }
+    ],
+    "unexercised": [
+      {
+        "line": 1,
+        "condition": "WHERE id IS NULL",
+        "mode": "direct",
+        "observed": {
+          "true": 0,
+          "false": 66,
+          "null": 0
+        },
+        "missing": [
+          "true"
+        ],
+        "reason": "outcome absent in sampled rows"
+      },
+      {
+        "line": 1,
+        "condition": "WHERE id IS NULL",
+        "mode": "wrapped",
+        "observed": {
+          "true": 0,
+          "false": 66,
+          "null": 0
+        },
+        "missing": [
+          "true"
+        ],
+        "reason": "outcome absent in sampled rows"
+      }
+    ],
+    "blocking_conditions": [
+      {
+        "line": 1,
+        "condition": "WHERE id IS NULL",
+        "mode": "direct",
+        "observed": {
+          "true": 0,
+          "false": 66,
+          "null": 0
+        },
+        "missing": [
+          "true"
+        ],
+        "reason": "outcome absent in sampled rows"
+      },
+      {
+        "line": 1,
+        "condition": "WHERE id IS NULL",
+        "mode": "wrapped",
+        "observed": {
+          "true": 0,
+          "false": 66,
+          "null": 0
+        },
+        "missing": [
+          "true"
+        ],
+        "reason": "outcome absent in sampled rows"
+      }
+    ],
+    "witness_errors": [],
+    "schema_conditions": [],
+    "scope": "Finite sampled rows; conditions are pre-statement evaluations, including narrow Boolean operands, not execution-path coverage. SQL semantics outside analyzed scopes, trigger logic, other combinations, constraints and larger datasets remain unproven. Application invariants, production runners, file-backed WAL and concurrency are not tested."
+  },
+  "witnesses": [
+    {
+      "mode": "direct",
+      "shape": "compound-1",
+      "target": "orders",
+      "initial_inserts": 2,
+      "reduced_inserts": 1,
+      "reduction_trials": 2,
+      "control_preserved": null,
+      "trace": [
+        {
+          "line": 0,
+          "operation": "SEED",
+          "copies": 1
+        },
+        {
+          "line": 1,
+          "operation": "DELETE",
+          "copies": 0
+        }
+      ],
+      "file": "witness-direct.sql"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "compound-1",
+      "target": "orders",
+      "initial_inserts": 2,
+      "reduced_inserts": 1,
+      "reduction_trials": 2,
+      "control_preserved": null,
+      "trace": [
+        {
+          "line": 0,
+          "operation": "SEED",
+          "copies": 1
+        },
+        {
+          "line": 1,
+          "operation": "DELETE",
+          "copies": 0
+        }
+      ],
+      "file": "witness-wrapped.sql"
+    }
+  ]
+}

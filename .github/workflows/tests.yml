@@ -1,0 +1,37 @@
+name: RowWitness
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -v
+      - run: python tools/build_app.py release.pyz
+      - run: python -I release.pyz demo
+      - run: python tools/comparison.py release.pyz
+      - run: python tools/upstream_benchmark.py release.pyz
+      - name: Frozen differential corpus
+        run: |
+          PYTHONPATH=. python evaluation/differential.py --frozen --workers 2 --out frozen.jsonl > frozen-summary.json
+          python -c 'import json; d=json.load(open("frozen-summary.json")); assert d["cases"]==120 and set(d["counts"]) <= {"detected","preserved","inconclusive_harmless","additional_verified_alert"}, d'
+      - name: Randomized differential tests
+        run: |
+          PYTHONPATH=. python evaluation/differential.py --varied --seed 669924 --count 2500 --workers 2 --out random.jsonl > random-summary.json
+          python -c 'import json; d=json.load(open("random-summary.json")); assert d["cases"]==2500 and set(d["counts"]) <= {"detected","preserved"}, d'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: differential-${{ matrix.python }}
+          path: |
+            frozen.jsonl
+            frozen-summary.json
+            random.jsonl
+            random-summary.json

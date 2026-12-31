@@ -1,0 +1,36 @@
+{
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "rowwitness": "1.2.0",
+  "platform": "linux",
+  "clean_wheel_install": true,
+  "offline_install": true,
+  "zipapp_before_install": true,
+  "packaged_comparisons_equal": true,
+  "upstream_counts": {
+    "agrees_no_issue": 28,
+    "false_positive_intent": 6,
+    "inconclusive_with_findings": 2,
+    "uncovered_intent_with_alert": 2
+  },
+  "frozen_counts": {
+    "detected": 62,
+    "preserved": 44,
+    "inconclusive_harmless": 12,
+    "additional_verified_alert": 2
+  },
+  "random_seed": 669921,
+  "random_counts": {
+    "preserved": 1044,
+    "detected": 1456
+  },
+  "example_exit_codes": {
+    "finding": 1,
+    "replay": 1,
+    "fixed": 0
+  },
+  "sha256": {
+    "rowwitness-1.2.0.pyz": "243ca100e4a44b5e2a48aff6c4a8738ad26e3e0c9796df3cf7ee6a87b99b68f0",
+    "rowwitness-1.2.0-py3-none-any.whl": "5fb1324d4f05d969acf5fb26a5225d064feefd139063c0f6ce4bd294d15da66a"
+  }
+}

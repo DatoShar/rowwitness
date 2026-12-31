@@ -1,0 +1,19 @@
+CREATE TABLE customer (
+  id INTEGER PRIMARY KEY,
+  name TEXT NOT NULL
+);
+
+CREATE TABLE orders (
+  id INTEGER PRIMARY KEY,
+  customer_id INTEGER NOT NULL REFERENCES customer(id) ON DELETE CASCADE,
+  reference TEXT NOT NULL UNIQUE
+);
+
+CREATE TABLE receipt (
+  order_id INTEGER NOT NULL REFERENCES orders(id) ON DELETE CASCADE,
+  version INTEGER NOT NULL,
+  body BLOB NOT NULL,
+  PRIMARY KEY (order_id, version)
+) WITHOUT ROWID;
+
+CREATE TABLE category (id INTEGER PRIMARY KEY, label TEXT NOT NULL);

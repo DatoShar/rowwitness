@@ -1,0 +1,36 @@
+{
+  "seed": 669922,
+  "cases": 2500,
+  "sqlite": "3.46.1",
+  "varied": true,
+  "counts": {
+    "detected": 1499,
+    "preserved": 1001
+  },
+  "seconds": 54.176
+}
+100/2500 {'detected': 51, 'preserved': 49}
+200/2500 {'detected': 111, 'preserved': 89}
+300/2500 {'detected': 182, 'preserved': 118}
+400/2500 {'detected': 242, 'preserved': 158}
+500/2500 {'detected': 311, 'preserved': 189}
+600/2500 {'detected': 375, 'preserved': 225}
+700/2500 {'detected': 438, 'preserved': 262}
+800/2500 {'detected': 498, 'preserved': 302}
+900/2500 {'detected': 549, 'preserved': 351}
+1000/2500 {'detected': 606, 'preserved': 394}
+1100/2500 {'detected': 654, 'preserved': 446}
+1200/2500 {'detected': 713, 'preserved': 487}
+1300/2500 {'detected': 773, 'preserved': 527}
+1400/2500 {'detected': 833, 'preserved': 567}
+1500/2500 {'detected': 899, 'preserved': 601}
+1600/2500 {'detected': 960, 'preserved': 640}
+1700/2500 {'detected': 1017, 'preserved': 683}
+1800/2500 {'detected': 1081, 'preserved': 719}
+1900/2500 {'detected': 1137, 'preserved': 763}
+2000/2500 {'detected': 1201, 'preserved': 799}
+2100/2500 {'detected': 1270, 'preserved': 830}
+2200/2500 {'detected': 1329, 'preserved': 871}
+2300/2500 {'detected': 1383, 'preserved': 917}
+2400/2500 {'detected': 1437, 'preserved': 963}
+2500/2500 {'detected': 1499, 'preserved': 1001}

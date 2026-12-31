@@ -1,0 +1,15 @@
+{
+  "seed": 20431,
+  "cases": 120,
+  "sqlite": "3.46.1",
+  "varied": false,
+  "counts": {
+    "detected": 62,
+    "preserved": 44,
+    "inconclusive_harmless": 12,
+    "additional_verified_alert": 2
+  },
+  "seconds": 4.61
+}
+100/120 {'detected': 50, 'preserved': 38, 'inconclusive_harmless': 10, 'additional_verified_alert': 2}
+120/120 {'detected': 62, 'preserved': 44, 'inconclusive_harmless': 12, 'additional_verified_alert': 2}

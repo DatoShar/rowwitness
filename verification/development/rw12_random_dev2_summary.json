@@ -1,0 +1,10 @@
+{
+  "seed": 283451,
+  "cases": 2000,
+  "sqlite": "3.55.0",
+  "counts": {
+    "detected": 1201,
+    "preserved": 799
+  },
+  "seconds": 20.519
+}

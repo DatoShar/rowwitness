@@ -1,0 +1,5741 @@
+{
+  "format": 3,
+  "tool": "1.2.0",
+  "sqlite": "3.55.0",
+  "status": "review",
+  "tables": 4,
+  "declared_foreign_keys": 2,
+  "generated_shapes": [
+    "paired",
+    "crossed",
+    "shared",
+    "optional"
+  ],
+  "runs": [
+    {
+      "mode": "direct",
+      "shape": "empty",
+      "inserts": 0,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "empty",
+      "inserts": 0,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "direct",
+      "shape": "paired",
+      "inserts": 8,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "paired",
+      "inserts": 8,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 2,
+          "after": 0,
+          "kind": "rows",
+          "lost": 2,
+          "missing_keys": 2
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 2,
+          "after": 0,
+          "kind": "rows",
+          "lost": 2,
+          "missing_keys": 2
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "crossed",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "crossed",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "shared",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "shared",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "optional",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "optional",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-1",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-1",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-2",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-2",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-3",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-3",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-4",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-4",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-5",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-5",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-6",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-6",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-7",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-7",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-8",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "blob ",
+        "blob 00ff",
+        "blob 7878787878787878787878787878787878787878787878787878787878787878"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-8",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "blob ",
+        "blob 00ff",
+        "blob 7878787878787878787878787878787878787878787878787878787878787878"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-9",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-9",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-10",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-10",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-11",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-11",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-12",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-12",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-13",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-13",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-14",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-14",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-15",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-15",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-16",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-16",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-17",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-17",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-18",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-18",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'RwCase'",
+        "'rwcase'",
+        "'  RowWitness  '"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-19",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-19",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-20",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-20",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-21",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-21",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-22",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-22",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-23",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-23",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-24",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-24",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-25",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-25",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-26",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-26",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-27",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-27",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-28",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-28",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "''",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+        "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-29",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-29",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-30",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-30",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-31",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-31",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "'\u00e9\ud834\udd1e'",
+        "' '",
+        "'ka'"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-32",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-32",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "0",
+        "-1",
+        "2147483648"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-33",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-33",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "-2147483649",
+        "9007199254740993",
+        "-9223372036854775808"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-34",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807",
+        "-0.25",
+        "0.125"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-34",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "9223372036854775807",
+        "-0.25",
+        "0.125"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    },
+    {
+      "mode": "direct",
+      "shape": "edge-35",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": false,
+          "effective": 0
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": false,
+          "effective": 1
+        }
+      ],
+      "findings": [],
+      "conditions": {},
+      "probe_values_observed": [
+        "1.5"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "preserved"
+    },
+    {
+      "mode": "wrapped",
+      "shape": "edge-35",
+      "inserts": 12,
+      "pragmas": [
+        {
+          "line": 2,
+          "name": "foreign_keys",
+          "value": "OFF",
+          "inside_transaction": true,
+          "effective": 1
+        },
+        {
+          "line": 11,
+          "name": "foreign_keys",
+          "value": "ON",
+          "inside_transaction": true,
+          "effective": 1
+        }
+      ],
+      "findings": [
+        {
+          "table": "orders",
+          "path": [
+            "customer",
+            "orders"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        },
+        {
+          "table": "receipt",
+          "path": [
+            "customer",
+            "orders",
+            "receipt"
+          ],
+          "before": 3,
+          "after": 0,
+          "kind": "rows",
+          "lost": 3,
+          "missing_keys": 3
+        }
+      ],
+      "conditions": {},
+      "probe_values_observed": [
+        "1.5"
+      ],
+      "triggers": [],
+      "column_mapping": {
+        "category": {
+          "id": "id",
+          "label": "label"
+        },
+        "customer": {
+          "id": "id",
+          "name": "name"
+        },
+        "orders": {
+          "id": "id",
+          "customer_id": "customer_id",
+          "reference": "reference"
+        },
+        "receipt": {
+          "order_id": "order_id",
+          "version": "version",
+          "body": "body"
+        }
+      },
+      "foreign_keys": 1,
+      "fk_violations": 0,
+      "integrity_ok": true,
+      "status": "violation"
+    }
+  ],
+  "coverage": {
+    "probes": [
+      {
+        "shape": "edge-1",
+        "table": "customer",
+        "column": "id",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-2",
+        "table": "customer",
+        "column": "name",
+        "requested": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ],
+        "observed": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ]
+      },
+      {
+        "shape": "edge-3",
+        "table": "category",
+        "column": "id",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-4",
+        "table": "orders",
+        "column": "id",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-5",
+        "table": "category",
+        "column": "label",
+        "requested": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ],
+        "observed": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ]
+      },
+      {
+        "shape": "edge-6",
+        "table": "orders",
+        "column": "customer_id",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-7",
+        "table": "orders",
+        "column": "reference",
+        "requested": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ],
+        "observed": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ]
+      },
+      {
+        "shape": "edge-8",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "blob ",
+          "blob 00ff",
+          "blob 7878787878787878787878787878787878787878787878787878787878787878"
+        ],
+        "observed": [
+          "blob ",
+          "blob 00ff",
+          "blob 7878787878787878787878787878787878787878787878787878787878787878"
+        ]
+      },
+      {
+        "shape": "edge-9",
+        "table": "receipt",
+        "column": "order_id",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-10",
+        "table": "receipt",
+        "column": "version",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-11",
+        "table": "customer",
+        "column": "id",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-12",
+        "table": "customer",
+        "column": "name",
+        "requested": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ],
+        "observed": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ]
+      },
+      {
+        "shape": "edge-13",
+        "table": "category",
+        "column": "id",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-14",
+        "table": "orders",
+        "column": "id",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-15",
+        "table": "category",
+        "column": "label",
+        "requested": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ],
+        "observed": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ]
+      },
+      {
+        "shape": "edge-16",
+        "table": "orders",
+        "column": "customer_id",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-17",
+        "table": "orders",
+        "column": "reference",
+        "requested": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ],
+        "observed": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ]
+      },
+      {
+        "shape": "edge-18",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ],
+        "observed": [
+          "'RwCase'",
+          "'rwcase'",
+          "'  RowWitness  '"
+        ]
+      },
+      {
+        "shape": "edge-19",
+        "table": "receipt",
+        "column": "order_id",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-20",
+        "table": "receipt",
+        "column": "version",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-21",
+        "table": "customer",
+        "column": "id",
+        "requested": [
+          "9223372036854775807"
+        ],
+        "observed": [
+          "9223372036854775807"
+        ]
+      },
+      {
+        "shape": "edge-22",
+        "table": "customer",
+        "column": "name",
+        "requested": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ],
+        "observed": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ]
+      },
+      {
+        "shape": "edge-23",
+        "table": "category",
+        "column": "id",
+        "requested": [
+          "9223372036854775807"
+        ],
+        "observed": [
+          "9223372036854775807"
+        ]
+      },
+      {
+        "shape": "edge-24",
+        "table": "orders",
+        "column": "id",
+        "requested": [
+          "9223372036854775807"
+        ],
+        "observed": [
+          "9223372036854775807"
+        ]
+      },
+      {
+        "shape": "edge-25",
+        "table": "category",
+        "column": "label",
+        "requested": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ],
+        "observed": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ]
+      },
+      {
+        "shape": "edge-26",
+        "table": "orders",
+        "column": "customer_id",
+        "requested": [
+          "9223372036854775807"
+        ],
+        "observed": [
+          "9223372036854775807"
+        ]
+      },
+      {
+        "shape": "edge-27",
+        "table": "orders",
+        "column": "reference",
+        "requested": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ],
+        "observed": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ]
+      },
+      {
+        "shape": "edge-28",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ],
+        "observed": [
+          "''",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 1024, sha256 6ab72eeb9e77)",
+          "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'\u2026 (length 4096, sha256 6896d9ea3f73)"
+        ]
+      },
+      {
+        "shape": "edge-29",
+        "table": "receipt",
+        "column": "order_id",
+        "requested": [
+          "9223372036854775807"
+        ],
+        "observed": [
+          "9223372036854775807"
+        ]
+      },
+      {
+        "shape": "edge-30",
+        "table": "receipt",
+        "column": "version",
+        "requested": [
+          "9223372036854775807"
+        ],
+        "observed": [
+          "9223372036854775807"
+        ]
+      },
+      {
+        "shape": "edge-31",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ],
+        "observed": [
+          "'\u00e9\ud834\udd1e'",
+          "' '",
+          "'ka'"
+        ]
+      },
+      {
+        "shape": "edge-32",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "0",
+          "-1",
+          "2147483648"
+        ],
+        "observed": [
+          "0",
+          "-1",
+          "2147483648"
+        ]
+      },
+      {
+        "shape": "edge-33",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ],
+        "observed": [
+          "-2147483649",
+          "9007199254740993",
+          "-9223372036854775808"
+        ]
+      },
+      {
+        "shape": "edge-34",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "9223372036854775807",
+          "-0.25",
+          "0.125"
+        ],
+        "observed": [
+          "9223372036854775807",
+          "-0.25",
+          "0.125"
+        ]
+      },
+      {
+        "shape": "edge-35",
+        "table": "receipt",
+        "column": "body",
+        "requested": [
+          "1.5"
+        ],
+        "observed": [
+          "1.5"
+        ]
+      }
+    ],
+    "skipped_probes": [],
+    "compound_attempts": 0,
+    "compound_seed_failures": [],
+    "trigger_populated_tables": {},
+    "omitted_sql_hints": {
+      "strings": [],
+      "numbers": []
+    },
+    "conditions": [],
+    "unexercised": [],
+    "blocking_conditions": [],
+    "witness_errors": [],
+    "schema_conditions": [],
+    "scope": "Finite sampled rows; conditions are pre-statement evaluations, including narrow Boolean operands, not execution-path coverage. SQL semantics outside analyzed scopes, trigger logic, other combinations, constraints and larger datasets remain unproven. Application invariants, production runners, file-backed WAL and concurrency are not tested."
+  },
+  "witnesses": [
+    {
+      "mode": "wrapped",
+      "shape": "paired",
+      "target": "receipt",
+      "initial_inserts": 8,
+      "reduced_inserts": 3,
+      "reduction_trials": 18,
+      "control_preserved": "direct",
+      "trace": [
+        {
+          "line": 0,
+          "operation": "SEED",
+          "copies": 1
+        },
+        {
+          "line": 9,
+          "operation": "DROP",
+          "copies": 0
+        }
+      ],
+      "file": "witness-wrapped.sql"
+    }
+  ]
+}

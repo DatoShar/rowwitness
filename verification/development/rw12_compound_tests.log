@@ -1,0 +1,16 @@
+test_cancelled_zero_total (tests.test_compound.CompoundRegression.test_cancelled_zero_total) ... ok
+test_case_and_between_in_not (tests.test_compound.PredicateCoverage.test_case_and_between_in_not) ... ok
+test_case_first_match_and_where (tests.test_compound.PredicateCoverage.test_case_first_match_and_where) ... ok
+test_correlated_aliases_can_refer_to_same_parent (tests.test_compound.PredicateCoverage.test_correlated_aliases_can_refer_to_same_parent) ... ok
+test_cte (tests.test_compound.PredicateCoverage.test_cte) ... ok
+test_impossible_and_unknown_are_inconclusive (tests.test_compound.PredicateCoverage.test_impossible_and_unknown_are_inconclusive) ... ok
+test_incomplete_coverage_retains_proven_loss (tests.test_compound.PredicateCoverage.test_incomplete_coverage_retains_proven_loss) ... ok
+test_self_join_distinct_alias_roles (tests.test_compound.PredicateCoverage.test_self_join_distinct_alias_roles) ... ok
+test_trigger_conditional_path_visible (tests.test_compound.PredicateCoverage.test_trigger_conditional_path_visible) ... ok
+test_trigger_derived_tables (tests.test_compound.PredicateCoverage.test_trigger_derived_tables) ... ok
+test_update_from_narrow_join (tests.test_compound.PredicateCoverage.test_update_from_narrow_join) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.550s
+
+OK

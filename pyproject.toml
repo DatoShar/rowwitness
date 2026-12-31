@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rowwitness"
+version = "1.2.0"
+description = "Generate and shrink SQLite migration counterexamples from an empty schema"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+rowwitness = "rowwitness.__main__:main"
+
+[tool.setuptools]
+packages = ["rowwitness", "rowwitness.examples"]
+
+[tool.setuptools.package-data]
+"rowwitness.examples" = ["*.sql"]

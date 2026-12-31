@@ -1,0 +1,19 @@
+SQLite 3.46.1   |   4 tables   |   2 foreign keys
+Fixture       direct           wrapped
+empty         preserved        preserved
+paired        preserved        violation
+crossed       preserved        violation
+shared        preserved        violation
+optional      preserved        violation
+Compound probes: 0 attempts.
+Edge probes: 70 runs, 35 findings/rejections.
+wrapped line 2 requested foreign_keys=OFF inside a transaction. Enforcement stayed ON.
+wrapped/paired  FK violations 0  integrity ok  FK enforcement on
+  "customer" -> "orders"   2 -> 0 rows   2 missing keys
+  "customer" -> "orders" -> "receipt"   2 -> 0 rows   2 missing keys
+wrapped witness for "receipt"   8 -> 3 inserts
+  migration line 9 (DROP)   matching copies 0
+Coverage — sampled observations only
+Finite sampled rows; conditions are pre-statement evaluations, including narrow Boolean operands, not execution-path coverage. SQL semantics outside analyzed scopes, trigger logic, other combinations, constraints and larger datasets remain unproven. Application invariants, production runners, file-backed WAL and concurrency are not tested.
+REVIEW   At least one run violated the preservation contract or failed to run.
+Report directory   /workspace/scratch/a37a7562bf79/rw12_verification/linux313/case

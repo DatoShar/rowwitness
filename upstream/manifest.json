@@ -1,0 +1,141 @@
+{
+  "atuin": {
+    "repo": "atuinsh/atuin",
+    "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+    "files": [
+      {
+        "path": "crates/atuin-client/migrations/20210422143411_create_history.sql",
+        "sha256": "0005c62417bc1d2eb56a5dc858c60346e811ed568114351e62cd3b571108f9c5"
+      },
+      {
+        "path": "crates/atuin-client/migrations/20220505083406_create-events.sql",
+        "sha256": "16209756b4480cad3f98d0e9361cf64ae83456a765694c833f49bc7557bee066"
+      },
+      {
+        "path": "crates/atuin-client/migrations/20220806155627_interactive_search_index.sql",
+        "sha256": "0a3ad8b525cb9ff405323d75efa3a9d7a29229afae51793567729c83f04916b3"
+      },
+      {
+        "path": "crates/atuin-client/migrations/20230315220114_drop-events.sql",
+        "sha256": "e3d451e99570f0ff658a62be7a7e30d6b7860c91efd2604862097d87e54e003f"
+      },
+      {
+        "path": "crates/atuin-client/migrations/20230319185725_deleted_at.sql",
+        "sha256": "63f539375dc808949f99479e1c68b9d5525bb04466f0aa8c10c8fbb0ff363cee"
+      },
+      {
+        "path": "crates/atuin-client/migrations/20260224000100_history_author_intent.sql",
+        "sha256": "85ca0bf437d20f7768d764866669f0d1c9a93f983f3b3627e82eb026b517366b"
+      },
+      {
+        "path": "crates/atuin-client/migrations/20260709214605_shell.sql",
+        "sha256": "3e998a7f7df2cdcc4593e3a8b0a4e3cc7da3f798869021e27638793ef17c589e"
+      }
+    ]
+  },
+  "vaultwarden": {
+    "repo": "dani-garcia/vaultwarden",
+    "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+    "files": [
+      {
+        "path": "migrations/sqlite/2018-01-14-171611_create_tables/up.sql",
+        "sha256": "a740cae87425cc3871bc126d969e5ce2a80ad6d81bcfe932da502f9457a3dc02"
+      },
+      {
+        "path": "migrations/sqlite/2018-02-17-205753_create_collections_and_orgs/up.sql",
+        "sha256": "8213f59817730d2c992524415f9ee627ba310b76d11800f9a818972705d8743b"
+      },
+      {
+        "path": "migrations/sqlite/2018-04-27-155151_create_users_ciphers/up.sql",
+        "sha256": "122a366fe68d7db54a940bc42d31aea5852d7966ef2f64f1a8346407bd3095e8"
+      },
+      {
+        "path": "migrations/sqlite/2018-05-08-161616_create_collection_cipher_map/up.sql",
+        "sha256": "6cb8a5119e749519a0278f7478b0575915e80574e8f0d7b9b467f288d0ef0c37"
+      },
+      {
+        "path": "migrations/sqlite/2018-05-25-232323_update_attachments_reference/up.sql",
+        "sha256": "b1bf705289c26b22ea0134242e81d64543cedf6bc2a965d214839ac8edcde216"
+      },
+      {
+        "path": "migrations/sqlite/2018-06-01-112529_update_devices_twofactor_remember/up.sql",
+        "sha256": "2e3e4eea25095e3748aefde9aceaecbb7759a5e187e33ffeba4fb0cd5645c796"
+      },
+      {
+        "path": "migrations/sqlite/2018-07-11-181453_create_u2f_twofactor/up.sql",
+        "sha256": "5c043030a720214b942b9cdd576d83d1eaf2ae592dcca23e90e5cbd92253f41e"
+      },
+      {
+        "path": "migrations/sqlite/2018-08-27-172114_update_ciphers/up.sql",
+        "sha256": "85b7d5e86e1203a6ac6667130eff24a933a69bca51926babbe1ad69c701cc8f1"
+      },
+      {
+        "path": "migrations/sqlite/2018-09-10-111213_add_invites/up.sql",
+        "sha256": "4f45c9f3f5651cdaa72734e46eec9484ab7779841dc5f54a9857890e905eb0db"
+      },
+      {
+        "path": "migrations/sqlite/2018-09-19-144557_add_kdf_columns/up.sql",
+        "sha256": "607f7d5073d906f1d2fa278b1dedae2870893459813544581fe5fe5cf518f388"
+      },
+      {
+        "path": "migrations/sqlite/2018-11-27-152651_add_att_key_columns/up.sql",
+        "sha256": "19618c5f001af08a80a8ea3d26b75c86312bc5566f5deba31852234ae31d7e8a"
+      },
+      {
+        "path": "migrations/sqlite/2019-05-26-216651_rename_key_and_type_columns/up.sql",
+        "sha256": "2b068f1e338a2a05b65aba8da8b92d8366fc0b17de7679b8f4a5c9b0e8be92cf"
+      }
+    ]
+  },
+  "syncthing": {
+    "repo": "syncthing/syncthing",
+    "commit": "c9236b1adc5368d46c020d2df1b2698745a7dcf8",
+    "schema_commit": "5313c75eba300b75888bb75a9c3d97cf0b3de180",
+    "schema_files": [
+      {
+        "path": "internal/db/sqlite/sql/schema/common/10-schema.sql",
+        "sha256": "f727ec709ee1c325cd81c167087f7725591a7c2f5062054ada80367f47b2c32f"
+      },
+      {
+        "path": "internal/db/sqlite/sql/schema/common/70-kv.sql",
+        "sha256": "da78c7b81f27d511f3def97c7b92f8c10f244c782a3ef00293a38c601a0b4d04"
+      },
+      {
+        "path": "internal/db/sqlite/sql/schema/folder/00-devices.sql",
+        "sha256": "e7e3aac2981d5a4230c66a7e3a55a6bfcc63c2768ac06c6d74b2fd0e82116ee6"
+      },
+      {
+        "path": "internal/db/sqlite/sql/schema/folder/20-files.sql",
+        "sha256": "ab580830dd5007e67fd81a91be5e9d8d47f0edfe1a3cd9a26aabe63ad8c3b548"
+      },
+      {
+        "path": "internal/db/sqlite/sql/schema/folder/30-indexids.sql",
+        "sha256": "700371ea791390901efe98de6d42d3206244cbb9a80977f391a5bf64dcd550a3"
+      },
+      {
+        "path": "internal/db/sqlite/sql/schema/folder/40-counts.sql",
+        "sha256": "839c7f4a42789f8ac9dad8356c0811656dd4dc1274bbc5250b8908b161b3ce87"
+      },
+      {
+        "path": "internal/db/sqlite/sql/schema/folder/50-blocks.sql",
+        "sha256": "eebd87aba3afb1ebcce6dd1a541c74d863fec61a208479299fe1cf59b6f5c0dc"
+      },
+      {
+        "path": "internal/db/sqlite/sql/schema/folder/50-mtimes.sql",
+        "sha256": "7c8c89b9fa2b6381d42489081b84ffb7e38583f12bbcb944defe863d868afaa4"
+      }
+    ],
+    "files": [
+      {
+        "path": "internal/db/sqlite/sql/migrations/folder/06-zero-size-dirs.sql",
+        "sha256": "3427136101095f1cd45ec27f81906e1eddccc7aa5887039bf1b2160d1f3ead05"
+      },
+      {
+        "path": "later/internal/db/sqlite/sql/migrations/folder/06-zero-size-dirs.sql",
+        "upstream_path": "internal/db/sqlite/sql/migrations/folder/06-zero-size-dirs.sql",
+        "commit": "522e0171184e370dd85feebee9b58508930052be",
+        "sha256": "cbd2ce0e8dedeb5334c5e3efd441b9623d3240fdeb1cbbfb94926df46e4d2bdb"
+      }
+    ]
+  }
+}

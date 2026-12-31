@@ -1,0 +1,17 @@
+test_demo_and_help (tests.test_cli.Commands.test_demo_and_help) ... ok
+test_filesystem_sql_is_blocked (tests.test_cli.Commands.test_filesystem_sql_is_blocked) ... ok
+test_fixed_with_no_failing_artifact (tests.test_cli.Commands.test_fixed_with_no_failing_artifact) ... ok
+test_inconclusive_output_keeps_concrete_witness (tests.test_cli.Commands.test_inconclusive_output_keeps_concrete_witness) ... ok
+test_missing_bad_and_huge_inputs (tests.test_cli.Commands.test_missing_bad_and_huge_inputs) ... ok
+test_no_clobber_or_partial_report (tests.test_cli.Commands.test_no_clobber_or_partial_report) ... ok
+test_omitting_output_writes_nothing (tests.test_cli.Commands.test_omitting_output_writes_nothing) ... ok
+test_optional_values_file (tests.test_cli.Commands.test_optional_values_file) ... ok
+test_output_parent_error (tests.test_cli.Commands.test_output_parent_error) ... ok
+test_returning_case_is_unmeasured (tests.test_cli.Commands.test_returning_case_is_unmeasured) ... ok
+test_saved_reports_reproduce_and_input_unchanged (tests.test_cli.Commands.test_saved_reports_reproduce_and_input_unchanged) ... ok
+test_unsupported_is_never_a_pass (tests.test_cli.Commands.test_unsupported_is_never_a_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 5.583s
+
+OK

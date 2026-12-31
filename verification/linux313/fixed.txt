@@ -1,0 +1,12 @@
+SQLite 3.46.1   |   4 tables   |   2 foreign keys
+Fixture       direct           wrapped
+empty         preserved        preserved
+paired        preserved        preserved
+crossed       preserved        preserved
+shared        preserved        preserved
+optional      preserved        preserved
+Compound probes: 0 attempts.
+Edge probes: 70 runs, 0 findings/rejections.
+Coverage — sampled observations only
+Finite sampled rows; conditions are pre-statement evaluations, including narrow Boolean operands, not execution-path coverage. SQL semantics outside analyzed scopes, trigger logic, other combinations, constraints and larger datasets remain unproven. Application invariants, production runners, file-backed WAL and concurrency are not tested.
+NO LOSS OBSERVED   Only the executed fixtures were checked. Untested data and branches remain unknown.

@@ -1,0 +1,13 @@
+{
+  "seed": 20431,
+  "cases": 120,
+  "sqlite": "3.55.0",
+  "counts": {
+    "detected": 60,
+    "preserved": 44,
+    "inconclusive_harmless": 12,
+    "extra_alert": 2,
+    "uncovered_inconclusive": 2
+  },
+  "seconds": 3.069
+}

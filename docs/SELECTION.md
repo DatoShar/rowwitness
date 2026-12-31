@@ -1,0 +1,28 @@
+# Why test SQLite upgrades with generated relationships?
+
+A schema change can be applied successfully and remove real records across more than one table. One [Drizzle report from an Electron app](https://github.com/drizzle-team/drizzle-orm/issues/5782) describes a default-value change affecting messages, attachments and actions for users who upgraded. Other reports concern [an ordering issue](https://github.com/drizzle-team/drizzle-orm/issues/5469), [EF Core](https://github.com/dotnet/efcore/issues/37598) and [Cloudflare's developer community](https://github.com/cloudflare/workers-sdk/discussions/13499). These are reports of recurring failures across different environments. They do not establish a population failure rate or imply every current framework version has the same bug.
+
+[SQLite documents the implicit delete during DROP TABLE](https://www.sqlite.org/foreignkeys.html#fk_schemacommands) and the [transaction rule for changing FK enforcement](https://sqlite.org/pragma.html#pragma_foreign_keys). [Cloudflare documents that deferral can still allow cascading deletes](https://developers.cloudflare.com/d1/sql-api/foreign-keys/). A per-framework fix can prevent a specific bad rebuild. Lossy INSERT SELECT mappings, incorrect reassignment and duplicate suppression can also leave all remaining constraints valid.
+
+## Existing tools checked before building
+
+| Existing option | What it already does | Where the proposed check differs |
+|---|---|---|
+| [sqlite-doctor](https://docs.rs/sqlite-doctor/latest/sqlite_doctor/) | Recognises risky rebuilds, FK actions and pragmas in SQL. | Execute automatically generated data and produce a failing SQL case, including migrations with no rebuild. |
+| [SQLite Rehearsal](https://github.com/KanadeK/sqlite-rehearsal) | Trials a migration on an existing database copy with invariants and rollback tests. | Start with empty DDL and automatically infer a row-preservation check. |
+| [SQLite Audit Kit](https://github.com/fuxing0910-hue/sqlite-audit-kit) | Compares schema, counts, candidate keys, NULLs, types and FK violations across snapshots. | Generate alternative ownership graphs and detect reassignment to a different valid parent. |
+| [SeedBase](https://seedbase.dev/) and [ddl2data](https://pypi.org/project/ddl2data/) | Produce related synthetic data. | Couple seeding with differential execution, typed comparison and failure reduction. |
+| [Reylo Migrate](https://reylo.dev/docs/migrate/sqlite) and [sqlite-migrate](https://mdg-labs.github.io/sqlite-migrate/) | Generate and apply migrations including table rebuilds. | Check the exact SQL a team already intends to deploy from any generator. |
+| [Atlas](https://atlasgo.io/lint/analyzers) and [LiteTap](https://github.com/lightstrikelabs/litetap) | Provide migration linting and SQL assertions respectively. | Discover a concrete counterexample without requiring a developer to predict an assertion or write linked fixtures. |
+
+The narrow gap is finding and reducing a concrete relational counterexample from the old schema and the proposed SQL, including script-versus-wrapper differences. I found no documented equivalent across these tools. This is a bounded search, not proof that no one has built one. The comparison tests evaluate ordinary checks rather than measuring these products head-to-head.
+
+## Final shortlist
+
+1. **SQLite upgrade data loss.** The evidence and alternatives above point to a cross-runner problem with reproducible failure cases. Selected.
+2. **Missing notes and attachments in knowledge migrations.** A [large Notion-to-Obsidian migration](https://github.com/obsidianmd/obsidian-importer/issues/561) reported skips, failed downloads and insufficient logs. The [official importer](https://github.com/obsidianmd/obsidian-help/blob/master/en/Import%20notes/Import%20from%20Notion.md) already performs conversion. Checking live completeness requires access to source data and link permissions.
+3. **PDF forms that fail in a screen reader.** [Accessibility users](https://www.reddit.com/r/accessibility/comments/1r85xxj/) reported inaccessible fields across viewers. [Acrobat](https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/fix-tags-and-reading-order/touch-reading-order-tool-pdfs.html) offers tagging and reading-order tools. Real verification requires the affected assistive technology and viewers.
+4. **Recurring appointment exceptions.** [FullCalendar users](https://github.com/fullcalendar/fullcalendar/issues/6451) reported duplicated moved events. A [Google Calendar importer](https://github.com/doxavore/ics-google-calendar-importer) already handles recurrence exceptions. Other calendar clients would require separate interoperability testing.
+5. **Georgian type rendering across font builds.** A [Google Fonts discussion](https://github.com/google/fonts/issues/10177) documents differences in the case feature for Mtavruli. [FontTools](https://github.com/fonttools/fonttools/blob/main/Doc/source/ttx.rst) exposes the font tables. Real user impact depends on the fonts, browser and shaping engine, which I could not verify broadly.
+
+Other screened areas included [Git portability](https://learn.microsoft.com/en-gb/azure/devops/repos/git/os-compatibility), [email migration](https://github.com/imapsync/imapsync), [privacy in support logs](https://github.com/google/har-sanitizer), [education imports](https://github.com/ankitects/anki-manual/blob/main/src/importing/text-files.md) and archive reconciliation. The archive idea was withdrawn given the existing tools. [Beyond Compare user reviews](https://www.g2.com/products/beyond-compare/reviews) also show substantial existing support for ordinary folder comparison.

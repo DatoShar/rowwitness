@@ -1,0 +1,1151 @@
+{
+  "sqlite": "3.55.0",
+  "results": [
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20220505083406_create-events.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 29,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20220505083406_create-events.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 29,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20220806155627_interactive_search_index.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 44,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20220806155627_interactive_search_index.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 44,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20230315220114_drop-events.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 44,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": true,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [
+          "table_removed"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "false_positive_intent"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20230315220114_drop-events.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 44,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": true,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [
+          "table_removed"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "false_positive_intent"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20230319185725_deleted_at.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 29,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20230319185725_deleted_at.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 29,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20260224000100_history_author_intent.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 32,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20260224000100_history_author_intent.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 32,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20260709214605_shell.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 38,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "atuin",
+      "commit": "c25713e9ec7989a8ca4865cb1531d52198ff0cbb",
+      "path": "crates/atuin-client/migrations/20260709214605_shell.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 38,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-02-17-205753_create_collections_and_orgs/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 160,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-02-17-205753_create_collections_and_orgs/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 160,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 0,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-04-27-155151_create_users_ciphers/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "rejected",
+        "error": "FOREIGN KEY constraint failed",
+        "intent_ok": false,
+        "strict_loss": null
+      },
+      "rowwitness": {
+        "exit": 2,
+        "status": "inconclusive",
+        "error": null,
+        "executed_runs": 169,
+        "unexercised_conditions": [
+          {
+            "condition": "WHERE folder_uuid IS NOT NULL",
+            "line": 28,
+            "missing": [
+              "true",
+              "false"
+            ],
+            "mode": "direct",
+            "observed": null,
+            "reason": "no populated observation"
+          }
+        ],
+        "skipped_value_probes": 53,
+        "concrete": true,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [
+          "columns_removed",
+          "foreign_key_changed"
+        ],
+        "rejected_runs": 168
+      },
+      "classification": "inconclusive_with_findings"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-04-27-155151_create_users_ciphers/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "rejected",
+        "error": "FOREIGN KEY constraint failed",
+        "intent_ok": false,
+        "strict_loss": null
+      },
+      "rowwitness": {
+        "exit": 2,
+        "status": "inconclusive",
+        "error": null,
+        "executed_runs": 169,
+        "unexercised_conditions": [
+          {
+            "condition": "WHERE folder_uuid IS NOT NULL",
+            "line": 28,
+            "missing": [
+              "true",
+              "false"
+            ],
+            "mode": "wrapped",
+            "observed": null,
+            "reason": "no populated observation"
+          }
+        ],
+        "skipped_value_probes": 53,
+        "concrete": true,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [
+          "columns_removed",
+          "foreign_key_changed"
+        ],
+        "rejected_runs": 168
+      },
+      "classification": "inconclusive_with_findings"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-05-08-161616_create_collection_cipher_map/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 48,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-05-08-161616_create_collection_cipher_map/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 48,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-05-25-232323_update_attachments_reference/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 54,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-05-25-232323_update_attachments_reference/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 54,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-06-01-112529_update_devices_twofactor_remember/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 54,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-06-01-112529_update_devices_twofactor_remember/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 54,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-07-11-181453_create_u2f_twofactor/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 166,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 176,
+        "concrete": true,
+        "witness_count": 1,
+        "trigger_populated_tables": {},
+        "finding_kinds": [
+          "rows"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "false_positive_intent"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-07-11-181453_create_u2f_twofactor/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 166,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 176,
+        "concrete": true,
+        "witness_count": 1,
+        "trigger_populated_tables": {},
+        "finding_kinds": [
+          "rows"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "false_positive_intent"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-08-27-172114_update_ciphers/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 73,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-08-27-172114_update_ciphers/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 73,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-09-10-111213_add_invites/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 76,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-09-10-111213_add_invites/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 76,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-09-19-144557_add_kdf_columns/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 114,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-09-19-144557_add_kdf_columns/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 114,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-11-27-152651_add_att_key_columns/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 85,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2018-11-27-152651_add_att_key_columns/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": false,
+        "issues": [],
+        "intentional_change": false
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 85,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2019-05-26-216651_rename_key_and_type_columns/up.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 88,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "vaultwarden",
+      "commit": "8c567d959512e6bd6aa7a90a06a1bba93afd5e40",
+      "path": "migrations/sqlite/2019-05-26-216651_rename_key_and_type_columns/up.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 0,
+        "status": "no_loss_observed",
+        "error": null,
+        "executed_runs": 165,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 88,
+        "concrete": false,
+        "witness_count": 0,
+        "trigger_populated_tables": {},
+        "finding_kinds": [],
+        "rejected_runs": 0
+      },
+      "classification": "agrees_no_issue"
+    },
+    {
+      "project": "syncthing",
+      "commit": "c9236b1adc5368d46c020d2df1b2698745a7dcf8",
+      "path": "internal/db/sqlite/sql/migrations/folder/06-zero-size-dirs.sql",
+      "variant": "original",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": false,
+        "strict_loss": true,
+        "issues": [
+          "new representation: SELECT device_idx, type, local_flags, deleted,size FROM counts"
+        ],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 95,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 102,
+        "concrete": true,
+        "witness_count": 1,
+        "trigger_populated_tables": {
+          "counts": [
+            "files"
+          ],
+          "indexids": [
+            "files"
+          ]
+        },
+        "finding_kinds": [
+          "rows"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "uncovered_intent_with_alert"
+    },
+    {
+      "project": "syncthing",
+      "commit": "c9236b1adc5368d46c020d2df1b2698745a7dcf8",
+      "path": "internal/db/sqlite/sql/migrations/folder/06-zero-size-dirs.sql",
+      "variant": "original",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": false,
+        "strict_loss": true,
+        "issues": [
+          "new representation: SELECT device_idx, type, local_flags, deleted,size FROM counts"
+        ],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 95,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 102,
+        "concrete": true,
+        "witness_count": 1,
+        "trigger_populated_tables": {
+          "counts": [
+            "files"
+          ],
+          "indexids": [
+            "files"
+          ]
+        },
+        "finding_kinds": [
+          "rows"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "uncovered_intent_with_alert"
+    },
+    {
+      "project": "syncthing",
+      "commit": "522e0171184e370dd85feebee9b58508930052be",
+      "path": "internal/db/sqlite/sql/migrations/folder/06-zero-size-dirs.sql",
+      "variant": "later revision",
+      "mode": "direct",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 95,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 102,
+        "concrete": true,
+        "witness_count": 1,
+        "trigger_populated_tables": {
+          "counts": [
+            "files"
+          ],
+          "indexids": [
+            "files"
+          ]
+        },
+        "finding_kinds": [
+          "rows"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "false_positive_intent"
+    },
+    {
+      "project": "syncthing",
+      "commit": "522e0171184e370dd85feebee9b58508930052be",
+      "path": "internal/db/sqlite/sql/migrations/folder/06-zero-size-dirs.sql",
+      "variant": "later revision",
+      "mode": "wrapped",
+      "reference": {
+        "outcome": "completed",
+        "intent_ok": true,
+        "strict_loss": true,
+        "issues": [],
+        "intentional_change": true
+      },
+      "rowwitness": {
+        "exit": 1,
+        "status": "review",
+        "error": null,
+        "executed_runs": 95,
+        "unexercised_conditions": [],
+        "skipped_value_probes": 102,
+        "concrete": true,
+        "witness_count": 1,
+        "trigger_populated_tables": {
+          "counts": [
+            "files"
+          ],
+          "indexids": [
+            "files"
+          ]
+        },
+        "finding_kinds": [
+          "rows"
+        ],
+        "rejected_runs": 0
+      },
+      "classification": "false_positive_intent"
+    }
+  ],
+  "counts": {
+    "agrees_no_issue": 28,
+    "false_positive_intent": 6,
+    "inconclusive_with_findings": 2,
+    "uncovered_intent_with_alert": 2
+  }
+}
